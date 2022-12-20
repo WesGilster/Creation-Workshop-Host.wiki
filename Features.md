@@ -20,5 +20,5 @@ It is possible to setup a different Pin to watch by doing this:
 }]
 `PinLowIsLowInk:true` → When the pin is low the low ink level is triggered. `PinLowIsLowInk:false` → When the pin is high the low ink level is triggered.
 
-You'll find this InkConfig in the slicing configuration of your choice. Slicing configurations are found here: [Default File Locations](https://github.com/WesGilster/Photonic3D/wiki/Features)
+You'll find this InkConfig in the slicing configuration of your choice. Slicing configurations are found here: [Default File Locations](https://github.com/WesGilster/Photonic3D/wiki/Default-Directories)
 
