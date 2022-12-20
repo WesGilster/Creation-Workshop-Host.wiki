@@ -13,12 +13,13 @@ This ink detector watches the configured Raspberry Pi GPIO (default is pin 0) to
 
 It is possible to setup a different Pin to watch by doing this:
 
-"InkConfig":[{
-   ...
-   "PrintMaterialDetector":"org.area515.resinprinter.inkdetection.gpio.GpioDigitalPinInkDetector",
-   "PrintMaterialDetectorSettings":{"Pin":13, "PinLowIsLowInk":true}     
-}]
-`PinLowIsLowInk:true` → When the pin is low the low ink level is triggered. `PinLowIsLowInk:false` → When the pin is high the low ink level is triggered.
+	"InkConfig":[{
+	   ...
+	   "PrintMaterialDetector":"org.area515.resinprinter.inkdetection.gpio.GpioDigitalPinInkDetector",
+	   "PrintMaterialDetectorSettings":{"Pin":13, "PinLowIsLowInk":true}     
+	}]
+`PinLowIsLowInk:true` → When the pin is low the low ink level is triggered.  
+`PinLowIsLowInk:false` → When the pin is high the low ink level is triggered.
 
 You'll find this InkConfig in the slicing configuration of your choice. Slicing configurations are found here: [Default File Locations](https://github.com/WesGilster/Photonic3D/wiki/Default-Directories)
 
