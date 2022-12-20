@@ -35,6 +35,6 @@ You can add as many timers as necessary, and are designed to be much more practi
            }
        });
 
-The timer above was written to be integrated into the peg example on the Calculator examples page [calculator examples](Scripting Calculator Examples). It allows each peg to be independently printed at a different exposure levels based on the master exposure level calculated by the printer. The trick to remember here is that if you use the “parameters” variable above, you can capture the state of any local variable at the time that your JavaScript calculator was running. Then Photonic3D will pass that object into the exposure function to be used during the actual exposure of your image.
+The timer above was written to be integrated into the peg example on the Calculator examples page [calculator examples](https://github.com/WesGilster/Photonic3D/wiki/Scripting-Calculator-Examples). It allows each peg to be independently printed at a different exposure levels based on the master exposure level calculated by the printer. The trick to remember here is that if you use the “parameters” variable above, you can capture the state of any local variable at the time that your JavaScript calculator was running. Then Photonic3D will pass that object into the exposure function to be used during the actual exposure of your image.
 
 There are of course, several examples of this throughout Photonic3d.
